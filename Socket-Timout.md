@@ -6,4 +6,4 @@ There are two ways to setup socket timeout:
 
 | Property | Type| Default | Description |
 | ------ | ------ | ------ | ----- |
-|  socketTimeout | int | 0 | connection is closed and SocketTimeoutException is thrown when a timeout is occurred on a socket read or accept |
+|  socketTimeout | int | 0 | connection is closed and SocketTimeoutException is thrown when a timeout is occurred on a socket read or accept. The default value is 0, which means infinite timeout. |
