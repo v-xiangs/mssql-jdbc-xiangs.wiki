@@ -3,3 +3,7 @@ Since 6.1.2, the Microsoft JDBC Driver for SQL Server starts to support socket t
 There are two ways to setup socket timeout:
  * connection URL
  * SQLServerDataSource object
+
+| Property | Type| Default | Description |
+| ------ | ------ | ------ | ----- |
+|  socketTimeout | int | 0 | -----  |
