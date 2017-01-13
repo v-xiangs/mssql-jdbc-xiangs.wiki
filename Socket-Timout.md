@@ -1,0 +1,5 @@
+Since 6.1.2, the Microsoft JDBC Driver for SQL Server starts to support socket timeout setting on connection.
+
+There are two ways to setup socket timeout:
+ * connection URL
+ * SQLServerDataSource object
