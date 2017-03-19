@@ -5,15 +5,15 @@ Host is an Azure SQL.
 set lag on all receiving packets: delay 2000ms.
 
 with old TNIR implementation:
-by defualt ==> 15s login timeout, Default TNIR (true with Azure): connection fails
-default 15s login timeout, set TNIR to true: connection fails
-default 15s login timeout, set TNIR to false: connection successes
+* by defualt ==> 15s login timeout, Default TNIR (true with Azure): connection fails
+* default 15s login timeout, set TNIR to true: connection fails
+* default 15s login timeout, set TNIR to false: connection successes
 
 
 with new TNIR implementation:
-by defualt ==> 15s login timeout, Default TNIR (false with Azure): connection successes.
-default 15s login timeout, set TNIR to true: connection fails
-default 15s login timeout, set TNIR to false: connection successes
+* by defualt ==> 15s login timeout, Default TNIR (false with Azure): connection successes.
+* default 15s login timeout, set TNIR to true: connection fails
+* default 15s login timeout, set TNIR to false: connection successes
 
 
 The implementation does not fix the situation when TNIR is set to true:
