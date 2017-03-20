@@ -8,18 +8,9 @@ Host is an Azure SQL.
 
 We found consistent results regarding to connection time.
 
-with default connection settings, connection establish performance increases with new implementation:
-* ~14 seconds with old implementation
-* ~11 seconds with new implementation
 
-with MultiSubnetFailover = true and TransparentNetworkIPResolution = false:
-* ~15 seconds with old implementation
-* ~15 seconds with new implementation
+| | default connection settings | MultiSubnetFailover = true and TransparentNetworkIPResolution = false | TransparentNetworkIPResolution = true | TransparentNetworkIPResolution = false |
+|--------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
+|Old implementation| 14 seconds | 15 seconds | 14 seconds | 11 seconds |
+|New implementation| 11 seconds | 15 seconds | 14 seconds | 11 seconds |
 
-with TransparentNetworkIPResolution = true:
-* ~14 seconds with old implementation
-* ~14 seconds with new implementation
-
-with TransparentNetworkIPResolution = false:
-* ~11 seconds with old implementation
-* ~11 seconds with new implementation
