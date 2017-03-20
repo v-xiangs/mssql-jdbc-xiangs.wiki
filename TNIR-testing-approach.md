@@ -21,4 +21,4 @@ We found consistent results regarding to connection time.
 
 ## Summary
 * With new implementation, the connection is faster with default connection settings.
-* The new implementation does not improve connection on high latency network very well for JDBC, since it may fail at SSL handshake with high latency network.
+* The new implementation does not improve connection on high latency network very well for JDBC, since it may fail at SSL handshake within high latency network.
