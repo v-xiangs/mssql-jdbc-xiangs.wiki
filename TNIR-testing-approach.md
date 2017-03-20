@@ -14,7 +14,7 @@ We found consistent results regarding to connection time.
 |Old implementation| 14 seconds | 15 seconds | 14 seconds | 11 seconds |
 |New implementation| 11 seconds | 15 seconds | 14 seconds | 11 seconds |
 
-| | 1100ms | 1150ms | 1200ms |
+| | set delay to 1100ms | set delay to 1150ms | set delay to 1200ms |
 |--------------------------|--------------------------|--------------------------|--------------------------|
 |Old implementation| success | fail | fail |
 |New implementation| success | success | fail |
