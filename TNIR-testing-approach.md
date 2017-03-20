@@ -16,8 +16,8 @@ We found consistent results regarding to connection time.
 
 | | set delay to 1100ms | set delay to 1150ms | set delay to 1200ms |
 |--------------------------|--------------------------|--------------------------|--------------------------|
-|Old implementation| success | fail | fail |
-|New implementation| success | success | fail |
+|Old implementation| success | fail at SSL handshake | fail at SSL handshake |
+|New implementation| success | success | fail at SSL handshake |
 
 ## Summary
 * With new implementation, the connection is faster with default connection settings.
