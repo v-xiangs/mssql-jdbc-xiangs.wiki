@@ -16,4 +16,4 @@ We found consistent results regarding to connection time.
 
 ## Summary
 * With new implementation, the connection is faster with default connection settings.
-* We could not reproduce a scenario where connection fails with old implementation but successes with new implementation.
+* However, we could not reproduce a scenario where connection fails with old implementation but successes with new implementation.
