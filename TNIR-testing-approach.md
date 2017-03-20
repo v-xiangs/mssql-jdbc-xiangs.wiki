@@ -6,8 +6,8 @@ On Linux (Ubuntu), we tested with `tc qdisc` command to control network.
 
 The host that we used for testing is an Azure SQL.
 
+## Test Data
 We found consistent results regarding to connection time.
-
 
 | | default connection settings | MultiSubnetFailover = true and TransparentNetworkIPResolution = false | TransparentNetworkIPResolution = true | TransparentNetworkIPResolution = false |
 |--------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
@@ -15,5 +15,5 @@ We found consistent results regarding to connection time.
 |New implementation| 11 seconds | 15 seconds | 14 seconds | 11 seconds |
 
 ## Summary
-With new implementation, the connection is faster with default connection settings.
-We could not reproduce a scenario where connection fails with old implementation but successes with new implementation.
+* With new implementation, the connection is faster with default connection settings.
+* We could not reproduce a scenario where connection fails with old implementation but successes with new implementation.
