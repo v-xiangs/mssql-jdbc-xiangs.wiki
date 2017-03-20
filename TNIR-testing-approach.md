@@ -14,5 +14,6 @@ We found consistent results regarding to connection time.
 |Old implementation| 14 seconds | 15 seconds | 14 seconds | 11 seconds |
 |New implementation| 11 seconds | 15 seconds | 14 seconds | 11 seconds |
 
+### Summary
 With new implementation, the connection is faster with default connection settings.
 We could not reproduce a scenario where connection fails with old implementation but successes with new implementation.
