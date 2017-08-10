@@ -6,5 +6,3 @@ mvn clean install -Pbuild42 -DskipTestTag=slow
 ```
 
 If `-DskipTestTag` is not provided in the command, all tests will be executed.
-
-***Will need to update ReadMe after next release.***
