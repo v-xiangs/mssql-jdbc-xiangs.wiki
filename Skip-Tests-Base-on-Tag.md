@@ -1,4 +1,4 @@
-give option to user to skip certain tests base on tags. (revised base on PR #114 )
+User can skip certain tests base on tags.
 
 For example, running the following command to build the driver will skip tests that are tagged as `slow`:
 ```
